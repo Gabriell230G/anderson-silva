@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /_relatorios/
+Sitemap: https://gabriell230g.github.io/anderson-silva/sitemap.xml
